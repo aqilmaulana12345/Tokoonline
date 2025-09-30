@@ -1,0 +1,50 @@
+/* Sidebar */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 250px;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+    z-index: 1040;
+  }
+  
+  .sidebar.open {
+    transform: translateX(0);
+  }
+  
+  /* Carousel custom controls */
+  .carousel-control-prev-icon,
+  .carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.6); /* hitam transparan */
+    border-radius: 50%; /* bulat */
+    padding: 20px; /* biar lebih besar */
+  }
+  
+  .carousel-control-prev-icon:hover,
+  .carousel-control-next-icon:hover {
+    background-color: rgba(0, 123, 255, 0.8); /* biru saat hover */
+  }
+  
+  /* Responsive buttons */
+  @media (max-width: 576px) {
+    /* Login / Signup */
+    .auth-btn {
+      padding: 0.25rem 0.5rem; /* lebih kecil */
+      font-size: 0.8rem;
+    }
+  
+    .auth-btn-group {
+      margin-left: 0 !important;
+      margin-right: auto !important; /* biar nempel kiri */
+      justify-content: flex-start !important;
+    }
+  
+    /* Category buttons */
+    .category-btn {
+      padding: 0.25rem 0.5rem;
+      font-size: 0.8rem;
+    }
+  }
+  
